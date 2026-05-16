@@ -1,0 +1,25 @@
+Requirement already satisfied: ctransformers in d:\medical project\medical-chatbot-using-llama-2-main\venv\lib\site-packages (0.2.5)
+Collecting ctransformers
+  Downloading ctransformers-0.2.27-py3-none-any.whl (9.9 MB)
+     ---------------------------------------- 9.9/9.9 MB 105.0 kB/s eta 0:00:00
+Requirement already satisfied: huggingface-hub in d:\medical project\medical-chatbot-using-llama-2-main\venv\lib\site-packages (from ctransformers) (0.14.1)
+Collecting py-cpuinfo<10.0.0,>=9.0.0
+  Downloading py_cpuinfo-9.0.0-py3-none-any.whl (22 kB)
+Requirement already satisfied: filelock in d:\medical project\medical-chatbot-using-llama-2-main\venv\lib\site-packages (from huggingface-hub->ctransformers) (3.29.0)
+Requirement already satisfied: fsspec in d:\medical project\medical-chatbot-using-llama-2-main\venv\lib\site-packages (from huggingface-hub->ctransformers) (2026.4.0)
+Requirement already satisfied: typing-extensions>=3.7.4.3 in d:\medical project\medical-chatbot-using-llama-2-main\venv\lib\site-packages (from huggingface-hub->ctransformers) (4.15.0)
+Requirement already satisfied: pyyaml>=5.1 in d:\medical project\medical-chatbot-using-llama-2-main\venv\lib\site-packages (from huggingface-hub->ctransformers) (6.0.3)
+Requirement already satisfied: requests in d:\medical project\medical-chatbot-using-llama-2-main\venv\lib\site-packages (from huggingface-hub->ctransformers) (2.34.2)
+Requirement already satisfied: packaging>=20.9 in d:\medical project\medical-chatbot-using-llama-2-main\venv\lib\site-packages (from huggingface-hub->ctransformers) (23.2)
+Requirement already satisfied: tqdm>=4.42.1 in d:\medical project\medical-chatbot-using-llama-2-main\venv\lib\site-packages (from huggingface-hub->ctransformers) (4.67.3)
+Requirement already satisfied: colorama in d:\medical project\medical-chatbot-using-llama-2-main\venv\lib\site-packages (from tqdm>=4.42.1->huggingface-hub->ctransformers) (0.4.6)
+Requirement already satisfied: certifi>=2023.5.7 in d:\medical project\medical-chatbot-using-llama-2-main\venv\lib\site-packages (from requests->huggingface-hub->ctransformers) (2026.4.22)
+Requirement already satisfied: charset_normalizer<4,>=2 in d:\medical project\medical-chatbot-using-llama-2-main\venv\lib\site-packages (from requests->huggingface-hub->ctransformers) (3.4.7)
+Requirement already satisfied: urllib3<3,>=1.26 in d:\medical project\medical-chatbot-using-llama-2-main\venv\lib\site-packages (from requests->huggingface-hub->ctransformers) (2.7.0)
+Requirement already satisfied: idna<4,>=2.5 in d:\medical project\medical-chatbot-using-llama-2-main\venv\lib\site-packages (from requests->huggingface-hub->ctransformers) (3.15)
+Installing collected packages: py-cpuinfo, ctransformers
+  Attempting uninstall: ctransformers
+    Found existing installation: ctransformers 0.2.5
+    Uninstalling ctransformers-0.2.5:
+      Successfully uninstalled ctransformers-0.2.5
+Successfully installed ctransformers-0.2.27 py-cpuinfo-9.0.0
